@@ -4,14 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Jack DeMarinis</title>
-    <link rel="icon" type="image/webp" href="favicon.webp" />
+    <link rel="icon" type="image/webp" href="static/images/favicon.webp" />
     <!-- Preconnect to external resources -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <!-- Preload critical assets -->
-    <link rel="preload" href="space_bg1.webp" as="image" type="image/webp" />
-    <link rel="preload" href="Jack_Headshot.webp" as="image" type="image/webp" />
-    <link rel="preload" href="style.css" as="style" />
+    <link rel="preload" href="static/images/spaceBg1.webp" as="image" type="image/webp" />
+    <link rel="preload" href="static/images/headshot.webp" as="image" type="image/webp" />
+    <link rel="preload" href="static/css/style.css" as="style" />
     <link
       rel="preload"
       href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Orbitron:wght@400;700&display=swap"
@@ -24,7 +24,7 @@
         rel="stylesheet"
       />
     </noscript>
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="static/css/style.css" />
   </head>
   <body>
     <nav class="navbar">
@@ -43,9 +43,9 @@
       <div class="hero-content">
         <div class="profile-photo">
           <picture>
-            <source srcset="Jack_Headshot.webp" type="image/webp" />
+            <source srcset="static/images/headshot.webp" type="image/webp" />
             <img
-              src="Jack_Headshot.webp"
+              src="static/images/headshot.webp"
               alt="Headshot of Jack P. DeMarinis"
               width="160"
               height="160"
@@ -82,29 +82,28 @@
               <span class="timeline-bar timeline-bar-industry" data-start="2026-06-01" data-end="present"></span>
             </div>
             <ul>
-              <li>Develop production C++ within a large-scale radar codebase, navigating a complex multi-module repository.</li>
-              <li>Build and integrate software for phased array radar systems.</li>
-              <li>Work in a Linux development environment.</li>
-              <li>Collaborate across an engineering team using Jira and GitHub for version control and issue tracking.</li>
+              <li>Develop production C++ within a large-scale, multi-module radar codebase.</li>
+              <li>Build and integrate software for phased array radar systems in a Linux environment.</li>
+              <li>Built a Python GUI that generates JSON test scenarios for automated integration testing.</li>
+              <li>Wrote a Python packet dissector to decode and inspect packet data.</li>
             </ul>
           </article>
 
           <article class="timeline-entry">
             <div class="timeline-header">
               <div>
-                <h3>Graduate Generative AI Research Assistant</h3>
+                <h3>Generative AI Research Assistant</h3>
                 <p>University of Rhode Island, Kingston, RI</p>
               </div>
-              <time>Sep 2025 - Jun 2026</time>
+              <time>May 2024 - Jun 2026</time>
             </div>
             <div class="timeline-track" aria-hidden="true">
-              <span class="timeline-bar timeline-bar-research" data-start="2025-09-01" data-end="2026-06-30"></span>
+              <span class="timeline-bar timeline-bar-research" data-start="2024-05-01" data-end="2026-06-30"></span>
             </div>
             <ul>
-              <li>Designed agentic, multi-step decision pipelines with tool calling and structured outputs to improve reliability across complex workflows.</li>
-              <li>Built reusable MCP-style tool interfaces connecting LLMs to external services and internal utilities.</li>
-              <li>Developed Linux and Docker workflows to support consistent builds and deployments across machines.</li>
-              <li>Implemented and maintained a PostgreSQL database to support reliable storage and fast query access.</li>
+              <li>Shipped backend services for AI workflows handling hundreds of requests per day.</li>
+              <li>Built RAG pipelines and multi-step LLM agents with tool calling, connected to external services and PostgreSQL.</li>
+              <li>Measured retrieval quality with a custom LLM-as-judge pipeline and synthetic test datasets.</li>
             </ul>
           </article>
 
@@ -120,28 +119,7 @@
               <span class="timeline-bar timeline-bar-builder" data-start="2026-01-01" data-end="2026-05-31"></span>
             </div>
             <ul>
-              <li>Built custom LLM and TTS software tools using the OpenAI API and ElevenLabs API.</li>
-              <li>Created standalone full-stack prototypes to quickly develop and demonstrate new ideas.</li>
-              <li>Communicated effectively in a remote workspace to keep projects documented and execution on track.</li>
-            </ul>
-          </article>
-
-          <article class="timeline-entry">
-            <div class="timeline-header">
-              <div>
-                <h3>Undergraduate Generative AI Research Assistant</h3>
-                <p>University of Rhode Island, Kingston, RI</p>
-              </div>
-              <time>May 2024 - Aug 2025</time>
-            </div>
-            <div class="timeline-track" aria-hidden="true">
-              <span class="timeline-bar timeline-bar-research-alt" data-start="2024-05-01" data-end="2025-08-31"></span>
-            </div>
-            <ul>
-              <li>Built LLM features using RAG, improving factual grounding across evaluation prompts.</li>
-              <li>Integrated LLM capabilities using OpenAI&apos;s API in combination with GCP, connecting to Gmail and Google Calendar and implementing Google OAuth for secure sign-in.</li>
-              <li>Developed and shipped backend services supporting AI workflows handling hundreds of requests per day.</li>
-              <li>Created evaluation scripts to compare model and prompt variants using consistent test sets and measurable latency, cost, and output-quality criteria.</li>
+              <li>Built LLM and text-to-speech tools and full-stack prototypes using the OpenAI and ElevenLabs APIs.</li>
             </ul>
           </article>
 
@@ -157,9 +135,9 @@
               <span class="timeline-bar timeline-bar-industry" data-start="2024-05-01" data-end="2025-01-31"></span>
             </div>
             <ul>
-              <li>Developed Python and C software on embedded Linux platforms, improving system reliability through repeatable test routines.</li>
-              <li>Diagnosed and resolved electrical and software issues using debugging, instrumentation, and logging.</li>
-              <li>Produced clear technical documentation to improve maintainability and team handoff.</li>
+              <li>Helped complete a Raspberry Pi heat-stress rig that automates relay switching and load-sensor readings.</li>
+              <li>Developed Python software on embedded Linux, including porting existing C routines to Python.</li>
+              <li>Diagnosed electrical and software faults using instrumentation, debugging, and logging.</li>
             </ul>
           </article>
 
@@ -175,9 +153,9 @@
               <span class="timeline-bar timeline-bar-industry-alt" data-start="2023-06-01" data-end="2023-12-31"></span>
             </div>
             <ul>
-              <li>Resolved Linux system issues using low-level command-line debugging and root-cause analysis.</li>
-              <li>Developed Bash, C, and C++ code for device-level integrations and internal tooling.</li>
-              <li>Implemented OCR pipelines and validation checks to improve system accuracy and robustness.</li>
+              <li>Developed C, C++, and Bash code for device-level integrations and internal tooling.</li>
+              <li>Resolved Linux system issues through command-line debugging and root-cause analysis.</li>
+              <li>Implemented OCR pipelines and validation checks to improve system accuracy.</li>
             </ul>
           </article>
 
@@ -208,12 +186,14 @@
           <p>University of Rhode Island, Kingston, RI - May 2026</p>
           <p>Accelerated B.S./M.S. (ABM) Program</p>
           <p>GPA: 4.00 / 4.00</p>
+          <p>Raymond M. Wright FastTrack Scholarship</p>
         </div>
         <div class="education-entry">
           <h3>Bachelor of Science: Computer Engineering</h3>
           <p>University of Rhode Island, Kingston, RI - May 2025</p>
           <p>Minor: Mathematics</p>
-          <p>GPA: 3.90 / 4.00</p>
+          <p>GPA: 3.92 / 4.00, Summa Cum Laude</p>
+          <p>Coursework: Embedded System Design, Digital Design with FPGAs, Digital Control Systems, Robotics</p>
         </div>
       </section>
 
@@ -221,63 +201,62 @@
         <h2>Technical Skills</h2>
         <div class="skills-grid">
           <div class="skill-category">
-            <h3>GenAI / LLM</h3>
-            <ul>
-              <li>OpenAI API</li>
-              <li>Gemini API</li>
-              <li>LangChain</li>
-              <li>Agentic architectures</li>
-              <li>MCP servers</li>
-              <li>Retrieval-augmented generation (RAG)</li>
-              <li>Embeddings</li>
-              <li>Prompt engineering</li>
-              <li>Local small language models</li>
-            </ul>
-          </div>
-          <div class="skill-category">
             <h3>Languages</h3>
             <ul>
-              <li>Python</li>
               <li>C++</li>
               <li>C</li>
+              <li>Python</li>
               <li>Bash</li>
-              <li>JavaScript</li>
-              <li>HTML/CSS</li>
-              <li>MIPS Assembly</li>
-              <li>LC-3</li>
-            </ul>
-          </div>
-          <div class="skill-category">
-            <h3>Tools &amp; Design</h3>
-            <ul>
-              <li>Visual Studio Code</li>
-              <li>Unity</li>
-              <li>Fusion 360</li>
-              <li>AutoCAD</li>
-              <li>MATLAB</li>
-              <li>Multisim</li>
-              <li>Mathcad</li>
               <li>VHDL</li>
-              <li>OpenMV IDE</li>
-              <li>Git / GitHub</li>
-              <li>Jira</li>
-              <li>ROS / ROS2</li>
+              <li>JavaScript</li>
+              <li>SQL</li>
             </ul>
           </div>
           <div class="skill-category">
-            <h3>ML / AI</h3>
+            <h3>Embedded</h3>
             <ul>
-              <li>PyTorch</li>
-              <li>Hugging Face Transformers</li>
-              <li>Hugging Face Datasets</li>
+              <li>Arduino</li>
+              <li>Raspberry Pi</li>
+              <li>Embedded Linux</li>
+              <li>UART</li>
+              <li>I2C</li>
+              <li>BLE</li>
+              <li>Sensor and relay/motor interfacing</li>
             </ul>
           </div>
           <div class="skill-category">
-            <h3>Backend / Systems</h3>
+            <h3>AI</h3>
+            <ul>
+              <li>LLM agents and orchestration</li>
+              <li>RAG</li>
+              <li>MCP servers</li>
+              <li>LangChain</li>
+              <li>OpenAI and Gemini APIs</li>
+              <li>PyTorch</li>
+              <li>Hugging Face</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3>Hardware &amp; Vision</h3>
+            <ul>
+              <li>ROS / ROS2</li>
+              <li>OpenMV</li>
+              <li>UR3 and Meca500 robot arms</li>
+              <li>RGB-D sensing</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3>Tools</h3>
             <ul>
               <li>Linux</li>
+              <li>Git / GitHub</li>
               <li>Docker</li>
-              <li>Google Cloud Console (GCP)</li>
+              <li>Jira</li>
+              <li>MATLAB / Simulink</li>
+              <li>Fusion 360</li>
+              <li>AutoCAD</li>
+              <li>Multisim</li>
+              <li>PostgreSQL</li>
             </ul>
           </div>
         </div>
@@ -286,48 +265,41 @@
       <section id="projects" class="projects reveal">
         <h2>Projects</h2>
         <div class="project-item">
-          <h3>AI Meeting Assistant</h3>
+          <h3>Robotic PCB Assembly Workcell (Capstone with Hayward Industries)</h3>
           <ul>
-            <li>Shipped a production full-stack app and deployment workflow on Railway with a PostgreSQL-backed data model for durable meeting artifacts.</li>
-            <li>Designed an LLM workflow with schema-first JSON outputs and validation to standardize summaries and action items for downstream integrations.</li>
-            <li>Built reliability into the pipeline (retries, idempotent writes, explicit failure states) to prevent partial processing and inconsistent data.</li>
-            <li>Created reusable prompts and templates to make the workflow repeatable and simple to enhance.</li>
+            <li>Prototyped a workcell with UR3 and Meca500 arms that places through-hole parts within ±0.3 mm, on a 2-person team.</li>
+            <li>Wrote OpenMV part-detection code that finds part position and orientation, then sends it over a framed UART protocol to the Python program controlling the UR3.</li>
+            <li>Designed and 3D-printed a suction end effector with lever-switch board detection, and assembled and wired a motor-driven vibratory part feeder.</li>
           </ul>
-          <a href="https://www.meetingmuncher.com/" target="_blank" rel="noopener noreferrer" class="project-link">
-            Visit Meeting Muncher
-          </a>
-        </div>
-        <div class="project-item">
-          <h3>Senior Capstone: Robotic Assembly &amp; Inspection</h3>
-          <ul>
-            <li>Built a modular automation workcell for through-hole PCBA assembly and inspection.</li>
-            <li>Designed end effectors, fixtures, and feeder hardware in CAD, iterated via rapid prototyping.</li>
-            <li>Integrated OpenMV vision for pose/orientation detection and UART/serial signaling to control code.</li>
-            <li>Wrote documentation and handoff notes (design decisions, layout, troubleshooting).</li>
-            <li>Presented the final system to a large audience, covering results and design tradeoffs.</li>
-          </ul>
-          <a href="CPR - Hayward Industries.pdf" target="_blank" rel="noopener noreferrer" class="project-link">
+          <a href="static/documents/haywardCapstoneReport.pdf" target="_blank" rel="noopener noreferrer" class="project-link">
             View Project Report
           </a>
         </div>
         <div class="project-item">
-          <h3>LLM Robotics</h3>
+          <h3>Project Pickle: Phone-Controlled Gecko Habitat Mister</h3>
           <ul>
-            <li>Built and simulated a mobile robot using ROS, integrating odometry and RGB-D camera data streams.</li>
-            <li>Worked with SLAM-generated localization and mapping outputs to support downstream state awareness.</li>
-            <li>Designed ROS nodes to preprocess sensor data and publish structured state representations for consumption by higher-level software.</li>
+            <li>Built an Arduino device that monitors temperature, humidity, and water level, controlled by phone over Bluetooth.</li>
+            <li>Integrated an I2C OLED display, UART Bluetooth module, and transistor-driven mister in a 3D-printed case.</li>
+          </ul>
+          <a href="https://github.com/jackdemarinis/projectPickle" target="_blank" rel="noopener noreferrer" class="project-link">
+            View GitHub Repo
+          </a>
+        </div>
+        <div class="project-item">
+          <h3>ROS Mobile Robot</h3>
+          <ul>
+            <li>Developed and simulated a ROS mobile robot using odometry, RGB-D camera data, and SLAM output.</li>
+            <li>Designed ROS nodes that preprocess sensor data and publish structured robot state to higher-level software.</li>
           </ul>
         </div>
         <div class="project-item">
-          <h3>Arduino Mister &amp; Water Level Control System</h3>
+          <h3>Meeting Muncher</h3>
           <ul>
-            <li>Developed an Arduino-based embedded system for environmental monitoring and remote misting control.</li>
-            <li>Integrated DHT11 temperature/humidity sensing, analog water level measurement, Bluetooth communication, and OLED visualization.</li>
-            <li>Built a mobile interface for real-time monitoring and misting control using Bluetooth.</li>
-            <li>Designed and assembled a custom enclosure in CAD using 3D-printed parts for a fully working prototype.</li>
+            <li>Shipped a full-stack Python and PostgreSQL app that turns meeting audio into summaries and action items.</li>
+            <li>Added retries, idempotent writes, and explicit failure states to prevent partial or inconsistent data.</li>
           </ul>
-          <a href="https://github.com/jackdemarinis/ProjectPickle" target="_blank" rel="noopener noreferrer" class="project-link">
-            View GitHub Repo
+          <a href="https://www.meetingmuncher.com/" target="_blank" rel="noopener noreferrer" class="project-link">
+            Visit Meeting Muncher
           </a>
         </div>
       </section>
@@ -351,7 +323,7 @@
           <div class="contact-grid">
             <div class="contact-item">
               <span class="contact-label">Location</span>
-              <span class="contact-value">Massachusetts</span>
+              <span class="contact-value">Brookline, MA</span>
             </div>
             <div class="contact-item">
               <span class="contact-label">Phone</span>
@@ -394,58 +366,6 @@
       <p>(c) 2026 Jack P. DeMarinis. All rights reserved.</p>
     </footer>
 
-    <script>
-      document.addEventListener('DOMContentLoaded', () => {
-        const text = 'Computer engineer building generative AI systems, full-stack prototypes, and robotics software.';
-        const target = document.getElementById('typewriter');
-        let index = 0;
-
-        function typeWriter() {
-          if (index < text.length) {
-            target.textContent += text.charAt(index);
-            index++;
-            setTimeout(typeWriter, 75);
-          } else {
-            target.classList.add('typing-done');
-          }
-        }
-
-        setTimeout(typeWriter, 1000);
-      });
-
-      function reveal() {
-        const reveals = document.querySelectorAll('.reveal');
-        for (const element of reveals) {
-          const windowHeight = window.innerHeight;
-          const elementTop = element.getBoundingClientRect().top;
-          const revealPoint = 150;
-          if (elementTop < windowHeight - revealPoint) {
-            element.classList.add('reveal-visible');
-          }
-        }
-      }
-      window.addEventListener('scroll', reveal);
-      reveal();
-
-      (function renderTimeline() {
-        const anchor = new Date(2022, 11, 1).getTime();
-        const now = Date.now();
-        const total = now - anchor;
-        const parse = (v) => v === 'present' ? now : new Date(v + 'T00:00:00').getTime();
-        const pct = (t) => ((t - anchor) / total) * 100;
-
-        document.querySelectorAll('.timeline-bar[data-start]').forEach((bar) => {
-          const start = parse(bar.dataset.start);
-          const end = parse(bar.dataset.end || 'present');
-          bar.style.setProperty('--start', pct(start).toFixed(2) + '%');
-          bar.style.setProperty('--span', (pct(end) - pct(start)).toFixed(2) + '%');
-        });
-
-        document.querySelectorAll('.timeline-scale span[data-date]').forEach((span) => {
-          const t = parse(span.dataset.date);
-          span.style.setProperty('--marker', pct(t).toFixed(2) + '%');
-        });
-      })();
-    </script>
+    <script src="static/js/main.js"></script>
   </body>
 </html>

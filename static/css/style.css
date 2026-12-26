@@ -108,7 +108,7 @@ a {
 .hero {
   position: relative;
   height: 100vh;
-  background-image: url('space_bg1.webp');
+  background-image: url('../images/spaceBg1.webp');
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
@@ -270,7 +270,7 @@ section p {
 
 .cta {
   position: relative;
-  background-image: url('space_bg2.webp');
+  background-image: url('../images/spaceBg2.webp');
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
