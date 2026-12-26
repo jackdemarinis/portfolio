@@ -1,0 +1,186 @@
+\documentclass[11pt]{article}
+
+% ---------- Packages ----------
+\usepackage[margin=0.75in]{geometry}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\usepackage{parskip}
+\usepackage{needspace}
+
+% ---------- Formatting ----------
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+
+\setlist[itemize]{
+  leftmargin=*,
+  topsep=0pt,
+  partopsep=0pt,
+  parsep=0pt,
+  itemsep=0pt,
+  noitemsep,
+  after=\vspace{3pt},
+  font=\footnotesize
+}
+
+\titlespacing{\section}{0pt}{10pt}{4pt}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\titlerule]
+
+% ---------- Document ----------
+\begin{document}
+
+% ---------- Header ----------
+\begin{center}
+    {\LARGE \textbf{Jack P. DeMarinis}} \\[2pt]
+    {\small
+    (413)~265--5165 \;|\;
+    \href{mailto:jackdemarinis9232@gmail.com}{jackdemarinis9232@gmail.com} \;|\;
+    \href{https://jackdemarinis.com}{jackdemarinis.com}
+    }
+\end{center}
+
+% ---------- Education ----------
+\section*{Education}
+\textbf{University of Rhode Island}, Kingston, RI \hfill May 2026 \\
+M.S. Electrical Engineering (Accelerated B.S./M.S. Program) \\
+GPA: 4.00 / 4.00
+
+\vspace{4pt}
+\textbf{University of Rhode Island}, Kingston, RI \hfill May 2025 \\
+B.S. Computer Engineering \\
+Minor: Mathematics \\
+GPA: 3.90 / 4.00
+
+% ---------- Technical Skills ----------
+\section*{Technical Skills}
+\textbf{GenAI / LLM:} OpenAI API, Gemini API, LangChain, agentic architectures,
+MCP servers, retrieval-augmented generation (RAG), embeddings, prompt engineering, local small language models
+
+\textbf{Languages:} Python, C++, C, Bash, JavaScript, HTML/CSS, MIPS Assembly, LC-3
+
+\textbf{Backend / Systems:} Linux, Docker, Google Cloud Console (GCP)
+
+\textbf{ML / AI:} PyTorch, Hugging Face Transformers and Datasets
+
+\textbf{Tools \& Design:} Visual Studio Code, Unity, Fusion 360, AutoCAD, MATLAB, Multisim, Mathcad, VHDL, OpenMV IDE, Git/GitHub, ROS / ROS2
+
+
+% ---------- Experience ----------
+\section*{Experience}
+{%
+\setlength{\parskip}{0pt}
+
+\needspace{4\baselineskip}
+\textbf{Graduate Generative AI Research Assistant} \hfill Sep 2025 -- Present \\
+University of Rhode Island, Kingston, RI
+\begin{itemize}
+    \item Designed agentic, multi-step decision pipelines with tool calling and structured outputs
+    to improve reliability across complex workflows.
+    \item Built reusable MCP-style tool interfaces connecting LLMs to external services and internal utilities.
+    \item Developed Linux and Docker workflows to support consistent builds and deployments across machines.
+    \item Implemented and maintained a PostgreSQL database to support reliable storage and fast query access.
+\end{itemize}
+
+\needspace{4\baselineskip}
+\textbf{Computer Engineering Intern} \hfill January 2026 -- May 2026 \\
+FireSale, Remote
+\begin{itemize}
+    \item Built custom LLM and TTS software tools using the OpenAI API and ElevenLabs API.
+    \item Created standalone full-stack prototypes to quickly develop and demonstrate new ideas.
+    \item Communicated effectively in a remote workspace to keep projects documented and execution on track.
+\end{itemize}
+
+\needspace{4\baselineskip}
+\textbf{Undergraduate Generative AI Research Assistant} \hfill May 2024 -- Aug 2025 \\
+University of Rhode Island, Kingstown, RI
+\begin{itemize}
+    \item Built LLM features using RAG, improving factual grounding
+    across evaluation prompts.
+    \item Integrated LLM capabilities using OpenAI’s API in combination with GCP, connecting to Gmail and Google Calendar and implementing Google OAuth for secure sign-in.
+    \item Developed and shipped backend services supporting AI workflows handling
+    hundreds of requests per day.
+    \item Evaluated retrieval quality with a custom LLM-as-judge pipeline and synthetic gold-chunk datasets.
+\end{itemize}
+
+\needspace{4\baselineskip}
+\textbf{Computer Engineering Intern} \hfill May 2024 -- Jan 2025 \\
+Electro Standards Laboratories, Cranston, RI
+\begin{itemize}
+    \item Developed Python software on embedded Linux platforms, including translating existing C routines into Python.
+    \item Diagnosed and resolved electrical and software issues using debugging, instrumentation, and logging.
+    \item Produced clear technical documentation to improve maintainability and team handoff.
+\end{itemize}
+
+\needspace{7\baselineskip}
+\textbf{Software Engineering Intern} \hfill Jun 2023 -- Dec 2023 \\
+IGT, West Greenwich, RI
+\begin{itemize}
+    \item Resolved Linux system issues using low-level command-line debugging and root-cause analysis.
+    \item Developed Bash, C, and C++ code for device-level integrations and internal tooling.
+    \item Implemented OCR pipelines and validation checks to improve system accuracy and robustness.
+\end{itemize}
+
+
+\needspace{4\baselineskip}
+\textbf{IT Consultant} \hfill Sep 2022 -- May 2024 \\
+URI IT Service Desk, Kingston, RI
+\begin{itemize}
+    \item Provided technical support and customer service to assist and guide users of URI technologies and tools.
+    \item Troubleshot and resolved a broad range of computer issues in macOS and Windows environments.
+    \item Utilized a standard IT ticketing system to document issues, communicate updates, and solve problems.
+\end{itemize}
+}%
+
+% ---------- Projects ----------
+\section*{Selected Projects}
+{%
+\setlength{\parskip}{0pt}
+
+\needspace{4\baselineskip}
+\textbf{AI Meeting Assistant}
+\begin{itemize}
+  \item Shipped a production full-stack app and deployment workflow on Railway with a PostgreSQL-backed data model for durable meeting artifacts.
+  \item Designed an LLM workflow with schema-first JSON outputs and validation to standardize summaries and action items for downstream integrations.
+  \item Built reliability into the pipeline (retries, idempotent writes, explicit failure states) to prevent partial processing and inconsistent data.
+  \item Created reusable prompts and templates to make the workflow repeatable and simple to enhance.
+\end{itemize}
+
+\needspace{4\baselineskip}
+\textbf{Senior Capstone: Robotic Assembly \& Inspection}
+\begin{itemize}
+    \item Built a modular automation workcell for through-hole PCBA assembly and inspection.
+    \item Designed end effectors, fixtures, and feeder hardware in CAD, iterated via rapid prototyping.
+    \item Integrated OpenMV vision for pose/orientation detection and UART/serial signaling to control code.
+    \item Wrote documentation and handoff notes (design decisions, layout, troubleshooting).
+    \item Presented the final system to a large audience, covering results and design tradeoffs.
+\end{itemize}
+
+\needspace{4\baselineskip}
+\textbf{LLM Robotics}
+\begin{itemize}
+    \item Built and simulated a mobile robot using ROS, integrating odometry
+    and RGB-D camera data streams.
+    \item Worked with SLAM-generated localization and mapping outputs
+    to support downstream state awareness.
+    \item Designed ROS nodes to preprocess sensor data and publish
+    structured state representations for consumption by higher-level software.
+\end{itemize}
+
+\needspace{4\baselineskip}
+\textbf{Arduino Mister \& Water Level Control System}
+\begin{itemize}
+    \item Developed an Arduino-based embedded system for environmental monitoring and remote misting control.
+    \item Integrated DHT11 temperature/humidity sensing, analog water level measurement, Bluetooth communication, and OLED visualization.
+    \item Built a mobile interface for real-time monitoring and misting control using Bluetooth.
+    \item Designed and assembled a custom enclosure in CAD using 3D-printed parts for a fully working prototype.
+\end{itemize}
+}%
+
+% ---------- Activities & Honors ----------
+\section*{Activities \& Honors}
+Dean’s List (every semester undergraduate and graduate) \\
+Raymond M. Wright FastTrack Scholarship (2025--2026) graduate school\\
+URI Club Wrestling Team \\
+Westfield High School Varsity Soccer Captain
+
+\end{document}

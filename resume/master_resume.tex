@@ -1,0 +1,142 @@
+\documentclass[10pt]{article}
+
+% Master resume: one page, aimed at embedded roles
+
+% ---------- Packages ----------
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{xcolor}
+\usepackage[top=0.25in,bottom=0.4in,left=0.65in,right=0.65in]{geometry}
+\usepackage{enumitem}
+\usepackage[hidelinks,pdftitle={Jack DeMarinis - Resume},pdfauthor={Jack P. DeMarinis}]{hyperref}
+\usepackage{titlesec}
+\usepackage{parskip}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+% ---------- Colors (match jackdemarinis.com) ----------
+\definecolor{navy}{HTML}{0A0A23}
+\definecolor{ember}{HTML}{F6511D}
+\definecolor{emberDark}{HTML}{C23A0C} % darker ember, readable as small text
+
+% ---------- Formatting ----------
+\newcommand{\employer}[1]{\textcolor{emberDark}{#1}}
+\newcommand{\dates}[1]{\textcolor{black!65}{#1}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1.5pt}
+\setlist[itemize]{label=\textcolor{ember}{\textbullet}, leftmargin=*, topsep=0pt, partopsep=0pt, parsep=0pt, itemsep=0.5pt, after=\vspace{3pt}}
+\titlespacing{\section}{0pt}{7pt}{3pt}
+\titleformat{\section}{\large\bfseries\color{navy}}{}{0pt}{}[{\color{ember}\titlerule[1.2pt]}]
+
+\begin{document}
+
+% ---------- Header ----------
+\begingroup
+\setlength{\fboxsep}{0pt}%
+\noindent\hspace*{-0.65in}\smash{\raisebox{-1.04in}[0pt][0pt]{\textcolor{navy}{\rule{\paperwidth}{1.6in}}}}\par
+\nointerlineskip
+\noindent\hspace*{-0.65in}\smash{\raisebox{-1.06in}[0pt][0pt]{\textcolor{ember}{\rule{\paperwidth}{0.04in}}}}\par
+\nointerlineskip
+\centering\color{white}
+{\fontsize{24}{27}\selectfont\textbf{Jack P. DeMarinis}}\par
+\vspace{4pt}
+{\textcolor{ember!75!white}{\textbf{Embedded Systems \;|\; AI Automation \;|\; C++ and Python}}}\par
+\vspace{4pt}
+{\small Brookline, MA \;|\; (413) 265-5165 \;|\;
+\href{mailto:jackdemarinis9232@gmail.com}{jackdemarinis9232@gmail.com} \;|\;
+\href{https://jackdemarinis.com}{jackdemarinis.com}\par
+\href{https://github.com/jackdemarinis}{github.com/jackdemarinis} \;|\;
+\href{https://www.linkedin.com/in/jack-demarinis-2a0196257}{linkedin.com/in/jack-demarinis-2a0196257}\par}
+\endgroup
+\vspace{13pt}
+
+% ---------- Skills ----------
+\section*{Technical Skills}
+\textbf{Languages:} C++, C, Python, Bash, VHDL, JavaScript, SQL
+
+\textbf{Embedded:} Arduino, Raspberry Pi, embedded Linux, UART, I2C, BLE, sensor and relay/motor interfacing
+
+\textbf{AI:} LLM agents and orchestration, RAG, MCP servers, LangChain, OpenAI and Gemini APIs, PyTorch, Hugging Face
+
+\textbf{Hardware \& Vision:} ROS/ROS2, OpenMV, UR3 and Meca500 robot arms, RGB-D sensing
+
+\textbf{Tools:} Linux, Git/GitHub, Docker, Jira, MATLAB/Simulink, Fusion 360, AutoCAD, Multisim, PostgreSQL
+
+% ---------- Experience ----------
+\section*{Experience}
+{\setlength{\parskip}{0pt}
+\textbf{Software Engineer II}, \employer{Raytheon, Marlborough, MA} \hfill \dates{Jun 2026 -- Present}
+\begin{itemize}
+    \item Develop production C++ within a large-scale, multi-module radar codebase.
+    \item Build and integrate software for phased array radar systems in a Linux environment.
+    \item Built a Python GUI that generates JSON test scenarios for automated integration testing.
+    \item Wrote a Python packet dissector to decode and inspect packet data.
+\end{itemize}
+
+\textbf{Generative AI Research Assistant}, \employer{University of Rhode Island, Kingston, RI} \hfill \dates{May 2024 -- Jun 2026}
+\begin{itemize}
+    \item Shipped backend services for AI workflows handling hundreds of requests per day.
+    \item Built RAG pipelines and multi-step LLM agents with tool calling, connected to external services and PostgreSQL.
+    \item Measured retrieval quality with a custom LLM-as-judge pipeline and synthetic test datasets.
+\end{itemize}
+
+\textbf{Computer Engineering Intern}, \employer{FireSale, Remote} \hfill \dates{Jan 2026 -- May 2026}
+\begin{itemize}
+    \item Built LLM and text-to-speech tools and full-stack prototypes using the OpenAI and ElevenLabs APIs.
+\end{itemize}
+
+\textbf{Computer Engineering Intern}, \employer{Electro Standards Laboratories, Cranston, RI} \hfill \dates{May 2024 -- Jan 2025}
+\begin{itemize}
+    \item Helped complete a Raspberry Pi heat-stress rig that automates relay switching and load-sensor readings.
+    \item Developed Python software on embedded Linux, including porting existing C routines to Python.
+    \item Diagnosed electrical and software faults using instrumentation, debugging, and logging.
+\end{itemize}
+
+\textbf{Software Engineering Intern}, \employer{IGT, West Greenwich, RI} \hfill \dates{Jun 2023 -- Dec 2023}
+\begin{itemize}
+    \item Developed C, C++, and Bash code for device-level integrations and internal tooling.
+    \item Resolved Linux system issues through command-line debugging and root-cause analysis.
+    \item Implemented OCR pipelines and validation checks to improve system accuracy.
+\end{itemize}
+}
+
+% ---------- Projects ----------
+\section*{Projects}
+{\setlength{\parskip}{0pt}
+\textbf{Robotic PCB Assembly Workcell}, \employer{Capstone with Hayward Industries (2-person team)} \hfill \dates{2024 -- 2025}
+\begin{itemize}
+    \item Prototyped a workcell with UR3 and Meca500 arms that places through-hole parts within $\pm$0.3 mm.
+    \item Wrote OpenMV part-detection code that finds part position and orientation, then sends it over a framed UART protocol to the Python program controlling the UR3.
+    \item Designed and 3D-printed a suction end effector with lever-switch board detection, and assembled and wired a motor-driven vibratory part feeder.
+\end{itemize}
+
+\textbf{Project Pickle: Phone-Controlled Gecko Habitat Mister},
+\href{https://github.com/jackdemarinis/projectPickle}{github.com/jackdemarinis/projectPickle}
+\begin{itemize}
+    \item Built an Arduino device that monitors temperature, humidity, and water level, controlled by phone over Bluetooth.
+    \item Integrated an I2C OLED display, UART Bluetooth module, and transistor-driven mister in a 3D-printed case.
+\end{itemize}
+
+\textbf{ROS Mobile Robot}
+\begin{itemize}
+    \item Developed and simulated a ROS mobile robot using odometry, RGB-D camera data, and SLAM output.
+    \item Designed ROS nodes that preprocess sensor data and publish structured robot state to higher-level software.
+\end{itemize}
+
+\textbf{Meeting Muncher}, \href{https://www.meetingmuncher.com}{meetingmuncher.com}
+\begin{itemize}
+    \item Shipped a full-stack Python and PostgreSQL app that turns meeting audio into summaries and action items.
+    \item Added retries, idempotent writes, and explicit failure states to prevent partial or inconsistent data.
+\end{itemize}
+}
+
+% ---------- Education ----------
+\section*{Education}
+\textbf{University of Rhode Island}, Kingston, RI \\
+\textbf{M.S. Electrical Engineering}, GPA 4.00, Raymond M. Wright FastTrack Scholarship \hfill \dates{May 2026} \\
+\textbf{B.S. Computer Engineering}, Mathematics Minor, GPA 3.92, Summa Cum Laude \hfill \dates{May 2025} \\
+\textbf{Coursework:} Embedded System Design, Digital Design with FPGAs, Digital Control Systems, Robotics
+
+\end{document}
